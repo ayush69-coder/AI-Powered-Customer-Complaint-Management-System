@@ -1,0 +1,47 @@
+{
+  "sample_complaint": {
+    "customer_name": "MediCare Pharmacy Inc.",
+    "product_name": "Amoxicillin 500mg Capsules",
+    "batch_number": "AMX-2024-0847",
+    "manufacturing_date": "2024-03-15",
+    "complaint_date": "2024-08-22",
+    "category": "Quality",
+    "severity": "High",
+    "description": "Customer reports that capsules from batch AMX-2024-0847 have an unusual discoloration. The capsules appear to have brown spots on the shell, which is inconsistent with the normal white/off-white appearance. Several bottles from the same batch have been identified with this issue. The customer has returned 3 bottles with affected capsules.",
+    "summary": "Discoloration observed in Amoxicillin 500mg capsules from batch AMX-2024-0847, with brown spots on capsule shells across multiple bottles.",
+    "ai_risk": "High",
+    "capa": "1. Quarantine remaining batch AMX-2024-0847. 2. Initiate investigation into capsule shell quality. 3. Contact capsule supplier for batch records. 4. Conduct stability testing on retained samples. 5. Review manufacturing process for potential cross-contamination. 6. Implement enhanced visual inspection at packaging stage.",
+    "status": "Investigating"
+  },
+  "sample_email_complaint": "From: dr.smith@medicarepharmacy.com\nTo: qa@pharmacompany.com\nSubject: URGENT: Quality Issue - Amoxicillin Batch AMX-2024-0847\n\nDear Quality Team,\n\nWe have received complaints from multiple patients regarding Amoxicillin 500mg capsules from batch AMX-2024-0847. The capsules show unusual brown discoloration spots.\n\nWe have identified 3 bottles with affected capsules so far. Our pharmacists are concerned about the stability and efficacy of the affected product.\n\nPlease investigate this matter urgently and advise on next steps.\n\nBest regards,\nDr. Sarah Smith\nHead Pharmacist\nMediCare Pharmacy Inc.",
+  "sample_api_response": {
+    "extraction": {
+      "customer_name": "MediCare Pharmacy Inc.",
+      "product_name": "Amoxicillin 500mg Capsules",
+      "batch_number": "AMX-2024-0847",
+      "manufacturing_date": "2024-03-15",
+      "complaint_date": "2024-08-22",
+      "category": "Quality",
+      "severity": "High",
+      "description": "Capsules from batch AMX-2024-0847 have unusual discoloration with brown spots on the shell.",
+      "confidence_score": 0.95
+    },
+    "risk_assessment": {
+      "risk": "High",
+      "score": 8,
+      "reason": "Product quality issue affecting multiple units across multiple bottles. Potential patient safety concern if efficacy is compromised.",
+      "urgency": "Action Required Within 24 Hours"
+    },
+    "completeness": {
+      "complete": true,
+      "score": 92,
+      "missing_fields": [],
+      "present_fields": ["Customer Name", "Product Name", "Batch Number", "Description", "Complaint Date"]
+    },
+    "duplicate_check": {
+      "is_duplicate": false,
+      "confidence": 0.98,
+      "reason": "No matching complaints found for this batch number with similar discoloration issue."
+    }
+  }
+}
